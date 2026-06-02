@@ -20,6 +20,8 @@
 
 ## End-to-End Deployment Timeline
 
+Total time: approximately **2 hours 33 minutes** (profile and relational tracks run in parallel).
+
 ![AJO Arch Foundations deployment timeline](images/ajo-foundations-timeline.svg)
 
 > [!NOTE]
