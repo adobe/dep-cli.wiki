@@ -17,7 +17,7 @@
 
 Total time: approximately **2 hours 33 minutes**.
 
-![AEP Foundations deployment timeline](images/aep-foundations-timeline.png)
+![AEP Foundations deployment timeline](images/aep-foundations-timeline.svg)
 
 > [!NOTE]
 > The sandbox must be in a "Ready" state for at least 60 minutes before running Step 1. All wait times are minimums.
