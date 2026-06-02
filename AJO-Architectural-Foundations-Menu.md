@@ -9,7 +9,8 @@
 | 5 | Load relational data | Activates relational datasets, uploads 11 CSV files to the Data Landing Zone (DLZ), and creates 11 dataflows using a one-time run | `Create relational base` must have completed; wait at least 15 minutes before running |
 | 6 | Deploy relational base & data | End-to-end relational deploy combining Steps 4 and 5 in a single ~20-minute operation with the 15-minute propagation wait handled automatically | — |
 
-> **Shortcut:** Step 6 combines Steps 4 and 5 into a single ~20-minute operation. Use it instead of running Steps 4 and 5 separately.
+> [!TIP]
+> Step 6 combines Steps 4 and 5 into a single ~20-minute operation. Use it instead of running Steps 4 and 5 separately.
 
 ![AJO Arch Foundations Menu](images/ajo-arch-foundations-menu.png)
 *Example terminal output*
@@ -22,6 +23,7 @@
 
 ![AJO Arch Foundations deployment timeline](images/ajo-foundations-timeline.svg)
 
+> [!NOTE]
 > The profile track (Steps 1→2→3) sets the critical path at ~2h 33min. The relational track (Steps 4→5 or Step 6) completes around the 2h 20min mark. All wait times are minimums.
 
 ---
@@ -44,7 +46,8 @@ See [Getting Started](Getting-Started) for the full environment file setup instr
 
 ## Step 1: Create Profile Base
 
-> **Before running this step**, ensure the sandbox has been in a "Ready" state for at least 60 minutes.
+> [!WARNING]
+> Before running this step, ensure the sandbox has been in a "Ready" state for at least 60 minutes.
 
 Takes approximately **5 minutes**. Creates:
 
@@ -54,7 +57,8 @@ Takes approximately **5 minutes**. Creates:
 - **Flow Service:** HTTP API Account and Dataflows
 - **Profile Service:** Merge Policies, Audiences, Daily Segment Job
 
-> **After this step completes, wait at least 60 minutes before running Step 2.** The CLI will prompt you to confirm this wait before Step 2 starts.
+> [!IMPORTANT]
+> After this step completes, wait at least 60 minutes before running Step 2. The CLI will prompt you to confirm this wait before Step 2 starts.
 
 <br>
 
@@ -64,7 +68,8 @@ Takes approximately **5 minutes**. Creates:
 
 ## Step 2: Load Profile Data
 
-> Wait at least **60 minutes** after completing Step 1 before running this step. The CLI will prompt you to confirm before proceeding.
+> [!IMPORTANT]
+> Wait at least 60 minutes after completing Step 1 before running this step. The CLI will prompt you to confirm before proceeding.
 
 Takes approximately **10 minutes**. Creates a fresh HTTP API base connection and dataflows, waits for flow initialization, then streams:
 
@@ -72,7 +77,8 @@ Takes approximately **10 minutes**. Creates a fresh HTTP API base connection and
 - **Stranger Things** profiles — traits only
 - **Decisioning** profiles — traits only
 
-> This step is **idempotent** — re-running it will overwrite existing trait records and skip duplicate events.
+> [!NOTE]
+> This step is idempotent — re-running it will overwrite existing trait records and skip duplicate events.
 
 **Common Errors:** If an error occurs you can re-execute the step. It will restream trait data and skip duplicate events.
 
@@ -84,7 +90,8 @@ Takes approximately **10 minutes**. Creates a fresh HTTP API base connection and
 
 ## Step 3: Check Profile Health
 
-> Wait at least **15 minutes** after completing Step 2 before running this step.
+> [!IMPORTANT]
+> Wait at least 15 minutes after completing Step 2 before running this step.
 
 Nothing is created. The health check runs per-identity profile lookups and dataset diagnostics against the Profile store, returning a PASS or FAIL result for each identity.
 
@@ -104,7 +111,8 @@ Nothing is created. The health check runs per-identity profile lookups and datas
 
 ## Step 4: Create Relational Base
 
-> **Before running this step**, ensure the sandbox has Orchestrated Campaigns available. After a sandbox reaches "Ready" state, wait up to **2 hours** before starting relational deployment.
+> [!WARNING]
+> Before running this step, ensure the sandbox has Orchestrated Campaigns available. After a sandbox reaches "Ready" state, wait up to 2 hours before starting relational deployment.
 
 Takes approximately **2 minutes** (includes a 60-second propagation wait for schema indexing). Creates:
 
@@ -120,7 +128,8 @@ Takes approximately **2 minutes** (includes a 60-second propagation wait for sch
 
 ## Step 5: Load Relational Data
 
-> Wait at least **15 minutes** after completing Step 4 before running this step.
+> [!IMPORTANT]
+> Wait at least 15 minutes after completing Step 4 before running this step.
 
 Takes approximately **10 minutes**. Performs the following:
 
@@ -139,7 +148,8 @@ Takes approximately **10 minutes**. Performs the following:
 
 ## Step 6: Deploy Relational Base & Data
 
-> **Before running this step**, ensure the sandbox has been in a "Ready" state for at least **2 hours**. The CLI will prompt you to confirm, then ask: `"This process takes ~20 minutes to complete. Continue?"`
+> [!WARNING]
+> Before running this step, ensure the sandbox has been in a "Ready" state for at least 2 hours. The CLI will prompt you to confirm, then ask: `"This process takes ~20 minutes to complete. Continue?"`
 
 Combines Steps 4 and 5 into a single end-to-end operation with the required 15-minute propagation wait handled automatically.
 
@@ -150,7 +160,8 @@ Takes approximately **20 minutes** and runs in two phases:
 - 11 relational schemas with descriptors (primary keys, foreign keys, version)
 - 11 datasets enabled for AJO orchestrated campaigns
 
-> **15-minute propagation wait** — the deployment pauses here to allow schemas to fully index before data loading begins.
+> [!IMPORTANT]
+> 15-minute propagation wait — the deployment pauses here to allow schemas to fully index before data loading begins.
 
 **Phase 2 — Data Loading (~10 min)**
 - Uploads data files to the Data Landing Zone (DLZ)

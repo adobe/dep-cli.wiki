@@ -19,6 +19,7 @@ Total time: approximately **2 hours 33 minutes**.
 
 ![AEP Foundations deployment timeline](images/aep-foundations-timeline.svg)
 
+> [!NOTE]
 > The sandbox must be in a "Ready" state for at least 60 minutes before running Step 1. All wait times are minimums.
 
 ---
@@ -48,7 +49,8 @@ Total time: approximately **2 hours 33 minutes**.
 
 ## Step 1: Create Profile Base
 
-> **Before running this step**, ensure the sandbox has been in a "Ready" state for at least 60 minutes.
+> [!WARNING]
+> Before running this step, ensure the sandbox has been in a "Ready" state for at least 60 minutes.
 
 Takes approximately **5 minutes**. Creates:
 
@@ -65,7 +67,8 @@ Takes approximately **5 minutes**. Creates:
   - Merge Policies (2) — default merge policy + dep: No Stitch
   - Audiences (1) — Any Event Streaming (within the hour)
 
-> **After this step completes, wait at least 60 minutes before running Step 2.** This allows AEP to finish propagating schema and dataset metadata from the control plane to the data plane. The CLI will prompt you to confirm this wait before Step 2 starts.
+> [!IMPORTANT]
+> After this step completes, wait at least 60 minutes before running Step 2. This allows AEP to finish propagating schema and dataset metadata from the control plane to the data plane. The CLI will prompt you to confirm this wait before Step 2 starts.
 
 <br>
 
@@ -75,7 +78,8 @@ Takes approximately **5 minutes**. Creates:
 
 ## Step 2: Load Profile Data
 
-> Wait at least **60 minutes** after completing Step 1 before running this step. The CLI will prompt you to confirm before proceeding.
+> [!IMPORTANT]
+> Wait at least 60 minutes after completing Step 1 before running this step. The CLI will prompt you to confirm before proceeding.
 
 Takes approximately **10 minutes**. Creates:
 
@@ -85,7 +89,8 @@ Takes approximately **10 minutes**. Creates:
   - **Depeche Mode profile** — traits (3 record datasets) and experience events (7 event datasets)
   - **Lookup data** — 3 lookup datasets (store, product, plan)
 
-> This step is **idempotent** — re-running it will overwrite existing trait records and skip duplicate events. It recreates the HTTP connection and dataflows fresh each time.
+> [!NOTE]
+> This step is idempotent — re-running it will overwrite existing trait records and skip duplicate events. It recreates the HTTP connection and dataflows fresh each time.
 
 <br>
 
@@ -95,7 +100,8 @@ Takes approximately **10 minutes**. Creates:
 
 ## Step 3: Check Profile Health
 
-> Wait at least **15 minutes** after completing Step 2 before running this step.
+> [!IMPORTANT]
+> Wait at least 15 minutes after completing Step 2 before running this step.
 
 Nothing is created. The health check runs per-identity profile lookups and dataset diagnostics against the Profile store, returning a PASS or FAIL result for each identity. A successful run reports all identities passing.
 
