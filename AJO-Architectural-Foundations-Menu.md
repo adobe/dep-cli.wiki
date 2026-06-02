@@ -21,7 +21,7 @@
 
 ## End-to-End Deployment Timeline
 
-![AJO Arch Foundations deployment timeline](images/ajo-foundations-timeline.svg)
+<img src="images/ajo-foundations-timeline.svg" alt="AJO Arch Foundations deployment timeline" width="100%">
 
 > [!NOTE]
 > The profile track (Steps 1→2→3) sets the critical path at ~2h 33min. The relational track (Steps 4→5 or Step 6) completes around the 2h 20min mark. All wait times are minimums.
