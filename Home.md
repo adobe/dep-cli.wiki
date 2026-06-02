@@ -17,7 +17,7 @@ A command-line tool for deploying Adobe Experience Platform (AEP) and Adobe Jour
 | Menu | What it does | Time |
 | --- | --- | --- |
 | [AEP Foundations](AEP-Foundations-Menu) | Creates profile schemas, datasets, audiences; loads profile data; validates via health check | ~2h 33min |
-| [AJO Architectural Foundations](AJO-Architectural-Foundations-Menu) | Covers both the profile and relational tracks end-to-end | ~3h 30min |
+| [AJO Architectural Foundations](AJO-Architectural-Foundations-Menu) | Creates profile schemas, datasets, audiences; loads profile data; validates via health check; creates relational schemas and datasets; loads relational data | ~3h 30min |
 | [Sandbox Management](Sandbox-Management-Menu) | Resets a sandbox (destructive; requires explicit confirmation) | — |
 
 ---
