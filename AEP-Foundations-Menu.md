@@ -6,10 +6,9 @@
 | 2 | Load profile data | Creates HTTP API connections and dataflows, then streams Depeche Mode profile data (traits and experience events) and lookup datasets | `Create profile base` must have completed; wait at least 60 minutes before running |
 | 3 | Check profile health | Validates that all profile data is present in the Profile store using per-identity lookups and dataset diagnostics | `Load profile data` must have completed; wait at least 15 minutes before running |
 
-![AEP Foundations Menu](images/aep-foundations-menu.png)
-*Example terminal output*
+**Terminal output**
 
-**Jump to:** [Prerequisites](#prerequisites) · [Step 1](#step-1-create-profile-base) · [Step 2](#step-2-load-profile-data) · [Step 3](#step-3-check-profile-health)
+![AEP Foundations Menu](images/aep-foundations-menu.png)
 
 ---
 
