@@ -9,6 +9,8 @@ AEP Foundations Menu
   b) Go back to "Main Menu"
 ```
 
+![AEP Foundations Menu](images/aep-foundations-menu.png)
+
 | # | Option | Description | Dependencies |
 | --- | --- | --- | --- |
 | 1 | Create profile base | Deploys identity namespaces, XDM field groups, schemas, datasets, merge policies, and audiences | — |
@@ -21,14 +23,7 @@ AEP Foundations Menu
 
 Total time: approximately **2 hours 33 minutes**.
 
-| Phase | Duration |
-| --- | --- |
-| Sandbox ready wait (minimum) | ~60 min |
-| Step 1: Create profile base | ~5 min |
-| Propagation wait | 60 min |
-| Step 2: Load profile data | ~10 min |
-| Propagation wait | 15 min |
-| Step 3: Check profile health | ~1–3 min |
+![AEP Foundations deployment timeline](images/aep-foundations-timeline.svg)
 
 > The sandbox must be in a "Ready" state for at least 60 minutes before running Step 1. All wait times are minimums.
 

@@ -12,6 +12,8 @@ AJO Arch Foundations Menu
   b) Go back to "Main Menu"
 ```
 
+![AJO Arch Foundations Menu](images/ajo-arch-foundations-menu.png)
+
 | # | Option | Description | Dependencies |
 | --- | --- | --- | --- |
 | 1 | Create profile base | Deploys identity namespaces, XDM field groups, schemas, datasets, HTTP API connections and dataflows, merge policies, and audiences | — |
@@ -27,27 +29,9 @@ AJO Arch Foundations Menu
 
 ## End-to-End Deployment Timeline
 
-The profile track (Steps 1→2→3) sets the critical path at approximately **2 hours 33 minutes**. The relational track (Steps 4→5 or Step 6) requires a 2-hour sandbox wait and completes around the 2h 20min mark. Steps 1 and 4 can be started in parallel.
+![AJO Arch Foundations deployment timeline](images/ajo-foundations-timeline.svg)
 
-**Profile track:**
-
-| Phase | Duration |
-| --- | --- |
-| Sandbox ready wait (minimum) | ~60 min |
-| Step 1: Create profile base | ~5 min |
-| Propagation wait | 60 min |
-| Step 2: Load profile data | ~10 min |
-| Propagation wait | 15 min |
-| Step 3: Check profile health | ~1–3 min |
-
-**Relational track:**
-
-| Phase | Duration |
-| --- | --- |
-| Sandbox ready wait (minimum) | ~120 min |
-| Steps 4+5 (or Step 6) | ~20 min |
-
-> All wait times are minimums.
+> The profile track (Steps 1->2->3) sets the critical path at ~2h 33min. The relational track (Steps 4->5 or Step 6) completes around the 2h 20min mark. All wait times are minimums.
 
 ---
 
@@ -61,7 +45,7 @@ Beyond the standard DEP CLI setup, the AJO Arch Foundations menu requires additi
 | --- | --- |
 | `SCOPES` | Must include both Experience Platform API **and** Adobe Journey Optimizer APIs *(e.g., cjm.suppression_service.client.delete, cjm.suppression_service.client.all, openid, session, AdobeID, read_organizations, additional_info.projectedProductContext)* |
 
-See the [README](https://github.com/OneAdobe/dep-cli#environment-setup) for the full environment file setup instructions.
+See [Getting Started](Getting-Started) for the full environment file setup instructions.
 
 ---
 
@@ -102,6 +86,8 @@ Takes approximately **10 minutes**. Creates a fresh HTTP API base connection and
 > Wait at least **15 minutes** after completing Step 2 before running this step.
 
 Nothing is created. The health check runs per-identity profile lookups and dataset diagnostics against the Profile store, returning a PASS or FAIL result for each identity.
+
+![Profile health check output](images/profile-health-check.png)
 
 ### Common Errors
 

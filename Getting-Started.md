@@ -9,8 +9,17 @@
    - Windows: PowerShell
    - Mac: bash
 3. Navigate to the `dep-cli` directory
+
+   ![root cli directory](images/root-cli-directory.png)
+
 4. Install dependencies: `npm install`
+
+   ![npm install](images/npm-install.png)
+
 5. Start the CLI: `npm start`
+
+   ![npm start](images/npm-start.png)
+
 6. To exit at any time: `CTRL`+`C` (Windows) or `Command`+`.` (Mac)
 
 ---
@@ -42,6 +51,17 @@ If you need to install Node.js on Windows, use nvm-windows:
 
 1. Download and install [nvm-windows](https://github.com/coreybutler/nvm-windows#installation--upgrades) using the **nvm-setup.zip** file
 2. Open PowerShell **as Administrator** and verify the install: `nvm ls`
+
+   ![nvm ls](images/nvm-ls.png)
+
 3. List available versions: `nvm list available`
+
+   ![nvm list available](images/nvm-list-available.png)
+
 4. Install the current LTS release: `nvm install <version>` (e.g., `nvm install 22.17.0`)
+
+   ![nvm install version](images/nvm-install-version.png)
+
 5. Set it as active: `nvm use <version>`
+
+   ![nvm use version](images/nvm-use-version.png)
