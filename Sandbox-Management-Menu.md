@@ -1,16 +1,12 @@
 # Sandbox Management Menu
 
-```text
-Sandbox Management Menu
-  1) Reset
-  b) Go back to "Main Menu"
-```
-
 ![Sandbox Management Menu](images/sandbox-management-menu.png)
 
 | # | Option | Description | Dependencies |
 | --- | --- | --- | --- |
 | 1 | Reset | Resets a sandbox, clearing ALL schemas, datasets, dataflows, identity configurations, segments, merge policies, and ingested profile data | Valid environment file with sandbox access |
+
+**Jump to:** [Prerequisites](#prerequisites) · [Step 1](#step-1-reset-sandbox)
 
 ---
 
@@ -33,6 +29,8 @@ Sandbox Management Menu
 - An Adobe Experience Platform role with **Sandbox Management** permissions for the target sandbox
 
 ---
+
+<br>
 
 ## Step 1: Reset Sandbox
 

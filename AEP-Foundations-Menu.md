@@ -1,14 +1,5 @@
 # AEP Foundations Menu
 
-```text
-AEP Foundations Menu
-  1) Create profile base
-  2) Load profile data
-  3) Check profile health
-  c) Clean sandbox
-  b) Go back to "Main Menu"
-```
-
 ![AEP Foundations Menu](images/aep-foundations-menu.png)
 
 | # | Option | Description | Dependencies |
@@ -16,6 +7,8 @@ AEP Foundations Menu
 | 1 | Create profile base | Deploys identity namespaces, XDM field groups, schemas, datasets, merge policies, and audiences | — |
 | 2 | Load profile data | Creates HTTP API connections and dataflows, then streams Depeche Mode profile data (traits and experience events) and lookup datasets | `Create profile base` must have completed; wait at least 60 minutes before running |
 | 3 | Check profile health | Validates that all profile data is present in the Profile store using per-identity lookups and dataset diagnostics | `Load profile data` must have completed; wait at least 15 minutes before running |
+
+**Jump to:** [Prerequisites](#prerequisites) · [Step 1](#step-1-create-profile-base) · [Step 2](#step-2-load-profile-data) · [Step 3](#step-3-check-profile-health)
 
 ---
 
@@ -50,6 +43,8 @@ Total time: approximately **2 hours 33 minutes**.
 
 ---
 
+<br>
+
 ## Step 1: Create Profile Base
 
 > **Before running this step**, ensure the sandbox has been in a "Ready" state for at least 60 minutes.
@@ -71,7 +66,11 @@ Takes approximately **5 minutes**. Creates:
 
 > **After this step completes, wait at least 60 minutes before running Step 2.** This allows AEP to finish propagating schema and dataset metadata from the control plane to the data plane. The CLI will prompt you to confirm this wait before Step 2 starts.
 
+<br>
+
 ---
+
+<br>
 
 ## Step 2: Load Profile Data
 
@@ -87,7 +86,11 @@ Takes approximately **10 minutes**. Creates:
 
 > This step is **idempotent** — re-running it will overwrite existing trait records and skip duplicate events. It recreates the HTTP connection and dataflows fresh each time.
 
+<br>
+
 ---
+
+<br>
 
 ## Step 3: Check Profile Health
 

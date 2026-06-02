@@ -1,17 +1,5 @@
 # AJO Architectural Foundations Menu
 
-```text
-AJO Arch Foundations Menu
-  1) Create profile base
-  2) Load profile data
-  3) Check profile health
-  4) Create relational base
-  5) Load relational data
-  6) Deploy relational base & data
-  c) Clean sandbox
-  b) Go back to "Main Menu"
-```
-
 ![AJO Arch Foundations Menu](images/ajo-arch-foundations-menu.png)
 
 | # | Option | Description | Dependencies |
@@ -25,13 +13,15 @@ AJO Arch Foundations Menu
 
 > **Shortcut:** Step 6 combines Steps 4 and 5 into a single ~20-minute operation. Use it instead of running Steps 4 and 5 separately.
 
+**Jump to:** [Prerequisites](#prerequisites) · [Step 1](#step-1-create-profile-base) · [Step 2](#step-2-load-profile-data) · [Step 3](#step-3-check-profile-health) · [Step 4](#step-4-create-relational-base) · [Step 5](#step-5-load-relational-data) · [Step 6](#step-6-deploy-relational-base--data)
+
 ---
 
 ## End-to-End Deployment Timeline
 
 ![AJO Arch Foundations deployment timeline](images/ajo-foundations-timeline.svg)
 
-> The profile track (Steps 1->2->3) sets the critical path at ~2h 33min. The relational track (Steps 4->5 or Step 6) completes around the 2h 20min mark. All wait times are minimums.
+> The profile track (Steps 1→2→3) sets the critical path at ~2h 33min. The relational track (Steps 4→5 or Step 6) completes around the 2h 20min mark. All wait times are minimums.
 
 ---
 
@@ -49,6 +39,8 @@ See [Getting Started](Getting-Started) for the full environment file setup instr
 
 ---
 
+<br>
+
 ## Step 1: Create Profile Base
 
 > **Before running this step**, ensure the sandbox has been in a "Ready" state for at least 60 minutes.
@@ -63,7 +55,11 @@ Takes approximately **5 minutes**. Creates:
 
 > **After this step completes, wait at least 60 minutes before running Step 2.** The CLI will prompt you to confirm this wait before Step 2 starts.
 
+<br>
+
 ---
+
+<br>
 
 ## Step 2: Load Profile Data
 
@@ -79,7 +75,11 @@ Takes approximately **10 minutes**. Creates a fresh HTTP API base connection and
 
 **Common Errors:** If an error occurs you can re-execute the step. It will restream trait data and skip duplicate events.
 
+<br>
+
 ---
+
+<br>
 
 ## Step 3: Check Profile Health
 
@@ -95,7 +95,11 @@ Nothing is created. The health check runs per-identity profile lookups and datas
 | --- | --- | --- |
 | `✗ Profile health check failed` / `events: FAIL` | Some profile fragments have not finished propagating or were not loaded successfully. | **Option 1:** Wait another 15 minutes and re-run Check profile health. **Option 2:** Re-run Load profile data, wait 15 minutes, then re-run Check profile health. |
 
+<br>
+
 ---
+
+<br>
 
 ## Step 4: Create Relational Base
 
@@ -107,7 +111,11 @@ Takes approximately **2 minutes** (includes a 60-second propagation wait for sch
 - **Relational XDM:** Schemas, descriptors (primary keys, foreign keys, version)
 - **Catalog:** Relational XDM datasets (enabled for orchestrated campaigns)
 
+<br>
+
 ---
+
+<br>
 
 ## Step 5: Load Relational Data
 
@@ -122,7 +130,11 @@ Takes approximately **10 minutes**. Performs the following:
 
 **Common Errors:** Each API call retries up to 3 times. If all retries fail, cleanup deletes all created source connections, target connections, and dataflows so you can re-attempt. Note: mapping sets cannot be deleted via API and may remain, but this does not affect re-deployment.
 
+<br>
+
 ---
+
+<br>
 
 ## Step 6: Deploy Relational Base & Data
 
