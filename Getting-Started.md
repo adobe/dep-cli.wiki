@@ -1,4 +1,5 @@
-> **Prerequisite:** Node.js must be installed on your machine. If you are on Windows and need to install Node.js, see [Windows Installation](#windows-installation) below.
+> [!NOTE]
+> Node.js must be installed on your machine. If you are on Windows and need to install Node.js, see [Windows Installation](#windows-installation) below.
 
 ## Installation
 
@@ -39,6 +40,7 @@ The CLI deploys artifacts to a sandbox defined by an environment file. You must 
 3. Set `SANDBOX_NAME` to the sandbox you want to target
 4. Save and close the file
 
+> [!TIP]
 > You will be prompted to enter the environment file name when running CLI commands and can reuse the same file across commands.
 
 ---
