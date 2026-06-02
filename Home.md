@@ -1,10 +1,14 @@
-A command-line tool for deploying Adobe Experience Platform (AEP) and Adobe Journey Optimizer (AJO) lab environments. Select a menu below for step-by-step instructions, deployment timelines, prerequisites, and troubleshooting.
+A command-line tool for deploying Adobe Experience Platform (AEP) and Adobe Journey Optimizer (AJO) lab environments. Select a page below for step-by-step instructions, deployment timelines, prerequisites, and troubleshooting.
 
 ---
 
-## Getting Started
+## Setup
 
-New to the CLI? Start here: **[Getting Started](Getting-Started)** — installation, environment file setup, and Windows Node.js installation.
+| Page | Description |
+| --- | --- |
+| [Node.js Setup (Windows)](Nodejs-Setup-Windows) | Install Node.js on Windows using nvm-windows |
+| [Installation](Installation) | Clone the repo, install dependencies, and start the CLI |
+| [Environment Setup](Environment-Setup) | Create and configure your environment file |
 
 ---
 
