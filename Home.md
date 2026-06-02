@@ -1,5 +1,3 @@
-# DEP CLI Wiki
-
 A command-line tool for deploying Adobe Experience Platform (AEP) and Adobe Journey Optimizer (AJO) lab environments. Select a menu below for step-by-step instructions, deployment timelines, prerequisites, and troubleshooting.
 
 ---

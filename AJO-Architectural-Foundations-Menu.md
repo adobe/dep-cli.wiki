@@ -1,5 +1,3 @@
-# AJO Architectural Foundations Menu
-
 ![AJO Arch Foundations Menu](images/ajo-arch-foundations-menu.png)
 
 | # | Option | Description | Dependencies |

@@ -1,5 +1,3 @@
-# Sandbox Management Menu
-
 ![Sandbox Management Menu](images/sandbox-management-menu.png)
 
 | # | Option | Description | Dependencies |

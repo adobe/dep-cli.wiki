@@ -1,5 +1,3 @@
-# Getting Started
-
 > **Prerequisite:** Node.js must be installed on your machine. If you are on Windows and need to install Node.js, see [Windows Installation](#windows-installation) below.
 
 ## Installation

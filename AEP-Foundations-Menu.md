@@ -1,5 +1,3 @@
-# AEP Foundations Menu
-
 ![AEP Foundations Menu](images/aep-foundations-menu.png)
 
 | # | Option | Description | Dependencies |
