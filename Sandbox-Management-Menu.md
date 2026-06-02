@@ -1,8 +1,11 @@
-![Sandbox Management Menu](images/sandbox-management-menu.png)
+## Options
 
 | # | Option | Description | Dependencies |
 | --- | --- | --- | --- |
 | 1 | Reset | Resets a sandbox, clearing ALL schemas, datasets, dataflows, identity configurations, segments, merge policies, and ingested profile data | Valid environment file with sandbox access |
+
+![Sandbox Management Menu](images/sandbox-management-menu.png)
+*Example terminal output*
 
 **Jump to:** [Prerequisites](#prerequisites) · [Step 1](#step-1-reset-sandbox)
 
