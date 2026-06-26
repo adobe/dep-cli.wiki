@@ -22,7 +22,7 @@
 
 Total time: approximately **2 hours 23 minutes** (profile and relational tracks run in parallel).
 
-![AJO Arch Foundations deployment timeline](images/ajo-foundations-timeline.svg)
+![AJO Arch Foundations deployment timeline](images/ajo-foundations-timeline.png)
 
 > [!NOTE]
 > The profile track (Steps 1→2→3) sets the critical path: ~2 min (Step 1) + 60 min wait + ~6 min (Step 2) + 15 min wait + health check ≈ ~2h 23min. The relational track (Step 6) completes in ~5 min after the 120-min sandbox wait. All wait times are minimums; actual execution times may vary.
