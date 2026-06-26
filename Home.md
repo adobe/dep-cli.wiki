@@ -24,5 +24,5 @@ A command-line tool for deploying Adobe Experience Platform (AEP) and Adobe Jour
 
 ## Links
 
-- [Repository](https://github.com/OneAdobe/dep-cli)
-- [File an Issue](https://github.com/OneAdobe/dep-cli/issues)
+- [Repository](https://github.com/adobe/dep-cli)
+- [File an Issue](https://github.com/adobe/dep-cli/issues)
