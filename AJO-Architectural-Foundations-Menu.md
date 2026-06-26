@@ -102,7 +102,7 @@ Nothing is created. The health check runs per-identity profile lookups and datas
 
 | Error | Description | Corrective Action |
 | --- | --- | --- |
-| `✗ Profile health check failed` / `events: FAIL` | Some profile fragments have not finished propagating or were not loaded successfully. | **Option 1:** Wait another 15 minutes and re-run Check profile health. **Option 2:** Re-run Load profile data, wait 15 minutes, then re-run Check profile health. |
+| `✗ Depeche Mode profile events` / `✗ Health check failed — wait 15 minutes and retry.` | Some profile fragments have not finished propagating or were not loaded successfully. The CLI shows which datasets have fewer events than expected. | **Option 1:** Wait another 15 minutes and re-run Check profile health. **Option 2:** Re-run Load profile data, wait 15 minutes, then re-run Check profile health. |
 
 <br>
 
