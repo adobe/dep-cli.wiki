@@ -7,10 +7,10 @@
 | 3 | Check profile health | Validates that all profile data is present in the Profile store using per-identity lookups and dataset diagnostics | `Load profile data` must have completed; wait at least 15 minutes before running |
 | 4 | Create relational base | Creates the customerID identity namespace, relational XDM schemas, primary key / foreign key / version descriptors, and datasets enabled for AJO orchestrated campaigns | Sandbox must have been in Ready state for at least 120 minutes (auto-enforced) |
 | 5 | Load relational data | Activates relational datasets (auto-polls up to 15 min), uploads 11 CSV files to the Data Landing Zone (DLZ), and creates 11 dataflows using a one-time run | `Create relational base` must have completed |
-| 6 | Deploy relational base & data | End-to-end relational deploy combining Steps 4 and 5 in a single ~20-minute operation with the 15-minute propagation wait handled automatically | Sandbox must have been in Ready state for at least 120 minutes (auto-enforced) |
+| 6 | Deploy relational base & data | End-to-end relational deploy combining Steps 4 and 5 in a single ~5-minute operation with the propagation wait handled automatically | Sandbox must have been in Ready state for at least 120 minutes (auto-enforced) |
 
 > [!TIP]
-> Step 6 combines Steps 4 and 5 into a single ~20-minute operation. Use it instead of running Steps 4 and 5 separately.
+> Step 6 combines Steps 4 and 5 into a single ~5-minute operation. Use it instead of running Steps 4 and 5 separately.
 
 **Terminal output**
 
@@ -20,12 +20,12 @@
 
 ## End-to-End Deployment Timeline
 
-Total time: approximately **2 hours 33 minutes** (profile and relational tracks run in parallel).
+Total time: approximately **2 hours 23 minutes** (profile and relational tracks run in parallel).
 
 ![AJO Arch Foundations deployment timeline](images/ajo-foundations-timeline.svg)
 
 > [!NOTE]
-> The profile track (Steps 1→2→3) sets the critical path at ~2h 33min. The relational track (Steps 4→5 or Step 6) completes around the 2h 20min mark. All wait times are minimums.
+> The profile track (Steps 1→2→3) sets the critical path: ~2 min (Step 1) + 60 min wait + ~6 min (Step 2) + 15 min wait + health check ≈ ~2h 23min. The relational track (Step 6) completes in ~5 min after the 120-min sandbox wait. All wait times are minimums; actual execution times may vary.
 
 ---
 
@@ -50,7 +50,7 @@ See [Getting Started](Getting-Started) for the full environment file setup instr
 > [!WARNING]
 > Before running this step, ensure the sandbox has been in a "Ready" state for at least 60 minutes.
 
-Takes approximately **5 minutes**. Creates:
+Takes approximately **2 minutes**. Creates:
 
 - **Identity namespaces:** customerID, planID, productID
 - **Standard XDM:** Field groups, identity/relationship/reference/friendly name descriptors, schemas (enabled for profile)
@@ -71,7 +71,7 @@ Takes approximately **5 minutes**. Creates:
 > [!IMPORTANT]
 > Wait at least 60 minutes after completing Step 1 before running this step. The CLI automatically checks dataset timestamps and will block with a message if the wait hasn't elapsed — no manual timing needed.
 
-Takes approximately **10 minutes**. Creates a fresh HTTP API base connection and dataflows, waits for flow initialization, then streams:
+Takes approximately **6 minutes**. Creates a fresh HTTP API base connection and dataflows, waits for flow initialization, then streams:
 
 - **Depeche Mode** (single profile) — traits and experience events
 - **Stranger Things** profiles — traits only
@@ -156,17 +156,17 @@ Takes approximately **10 minutes**. Performs the following:
 
 Combines Steps 4 and 5 into a single end-to-end operation with the required 15-minute propagation wait handled automatically.
 
-Takes approximately **20 minutes** and runs in two phases:
+Takes approximately **5 minutes** and runs in two phases:
 
-**Phase 1 — Schema Deployment (~3 min)**
+**Phase 1 — Schema Deployment (~2 min)**
 - Identity namespaces: customerID
 - 11 relational schemas with descriptors (primary keys, foreign keys, version)
 - 11 datasets enabled for AJO orchestrated campaigns
 
 > [!IMPORTANT]
-> 15-minute propagation wait — the deployment pauses here to allow schemas to fully index before data loading begins.
+> After schema deployment the CLI polls relational dataset status (up to 15 minutes) before proceeding — this typically resolves in under a minute.
 
-**Phase 2 — Data Loading (~10 min)**
+**Phase 2 — Data Loading (~3 min)**
 - Uploads data files to the Data Landing Zone (DLZ)
 - Looks up 11 datasets from AEP Catalog
 - Clears any existing dataflows for those datasets
