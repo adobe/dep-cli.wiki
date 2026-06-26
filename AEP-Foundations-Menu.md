@@ -14,7 +14,7 @@
 
 ## End-to-End Deployment Timeline
 
-Total time: approximately **2 hours 33 minutes**.
+Total time: approximately **2 hours 24 minutes**.
 
 ![AEP Foundations deployment timeline](images/aep-foundations-timeline.svg)
 
@@ -51,7 +51,7 @@ Total time: approximately **2 hours 33 minutes**.
 > [!WARNING]
 > Before running this step, ensure the sandbox has been in a "Ready" state for at least 60 minutes.
 
-Takes approximately **5 minutes**. Creates:
+Takes approximately **2 minutes**. Creates:
 
 - **Identity Namespaces (4):** customerID, storeID, productID, planID
 - **Schema Registry:**
@@ -67,7 +67,7 @@ Takes approximately **5 minutes**. Creates:
   - Audiences (1) — Any Event Streaming (within the hour)
 
 > [!IMPORTANT]
-> After this step completes, wait at least 60 minutes before running Step 2. This allows AEP to finish propagating schema and dataset metadata from the control plane to the data plane. The CLI will prompt you to confirm this wait before Step 2 starts.
+> After this step completes, wait at least 60 minutes before running Step 2. This allows AEP to finish propagating schema and dataset metadata from the control plane to the data plane. The CLI automatically enforces this — if you run Step 2 too soon, it will block and tell you how many minutes remain.
 
 <br>
 
@@ -78,9 +78,9 @@ Takes approximately **5 minutes**. Creates:
 ## Step 2: Load Profile Data
 
 > [!IMPORTANT]
-> Wait at least 60 minutes after completing Step 1 before running this step. The CLI will prompt you to confirm before proceeding.
+> Wait at least 60 minutes after completing Step 1 before running this step. The CLI automatically checks dataset timestamps and will block with a message if the wait hasn't elapsed — no manual timing needed.
 
-Takes approximately **10 minutes**. Creates:
+Takes approximately **6 minutes**. Creates:
 
 - An HTTP API base connection and 10 dataflows (one per dataset)
 - Waits up to 5 minutes for all dataflows to reach an active state
