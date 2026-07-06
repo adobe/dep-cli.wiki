@@ -1,5 +1,5 @@
 > [!NOTE]
-> If you are on Windows and need to install Node.js first, see [Node.js Setup (Windows)](Nodejs-Setup-Windows) before continuing.
+> If you need to install Node.js first, see [Node.js Setup](Nodejs-Setup-Windows) (Windows and macOS) before continuing.
 
 ## Fresh install
 
