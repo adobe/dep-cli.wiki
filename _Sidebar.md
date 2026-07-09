@@ -1,5 +1,5 @@
 - [[Home]]
-- [[Node.js Setup|Nodejs-Setup-Windows]]
+- [[Node.js Setup|Nodejs-Setup]]
 - [[Installation]]
 - [[Environment Setup|Environment-Setup]]
 - [[AEP Foundations Menu|AEP-Foundations-Menu]]
