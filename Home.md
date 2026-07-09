@@ -6,7 +6,7 @@ A command-line tool for deploying Adobe Experience Platform (AEP) and Adobe Jour
 
 | Page | Description |
 | --- | --- |
-| [Node.js Setup (Windows)](Nodejs-Setup-Windows) | Install Node.js on Windows using nvm-windows |
+| [Node.js Setup](Nodejs-Setup) | Install Node.js |
 | [Installation](Installation) | Clone the repo, install dependencies, and start the CLI |
 | [Environment Setup](Environment-Setup) | Create and configure your environment file |
 
